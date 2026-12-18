@@ -226,3 +226,49 @@ However, these drops don't go further than the previous December, and the peaks 
 ![Invoices by month](/Plots/Question_5_C_Final.png)
 
 There isn't really a trend among the amount of shipments in a month, aside that there are between 5,300 and 6,000 shipments per month, with the lowest coming in February, likely because it's a shorted month than the rest.
+
+## Assignment 3: PowerBI
+
+This assignment focused on creating an interactive dashboard for employees of the company to use in viewing statistics and metrics related to transportation, and contained 4 sheets.
+
+**Sheet 1: Overview**
+
+The first sheet contains an overview of the total transportation costs and average invoice delay for each site. 
+
+There is also a chart showing the invoice totals by transportation mode, further broken down by region.
+
+These visuals can be changed so that only shipments in a specific year are calculated for these totals.
+
+![PowerBI Overview](/Images/PowerBI_Overview.png)
+
+**Sheet 2: Delay Analysis**
+
+The second sheet contains an analysis of the delay between a transaction being shipped and its invoice being received.
+
+The first visual shows the average delay between these two by transportation mode, and includes a bar extending one standard deviation away from the average.
+In other words, the area within the black bars contains ~68% of the transactions.
+
+The second visual is a histogram showing the amount of invoices received within each timeframe, separated by transportation mode.
+
+These visuals can be changed so that only shipments in a specific year, from a specific site, or within a certain division are calculated and shown.
+
+![PowerBI Delay Analysis](/Images/PowerBI_Delay_Analysis.png)
+
+**Sheet 3: Forecasting**
+
+The third sheet displays the total transportation cost for each month, as well as forecasts the following 12 months based on this data.
+The forecast shades in an area around the prediction line, as a range for the estimation since it's unlikely to be exactly on the line.
+This prediction is programmed to be 95% accurate, assuming the data of the past predicts the future.
+
+This visual can be changed so that only shipments transported via a specific mode, from a specific site, or within a certain division are calculated and shown.
+
+![PowerBI Forecasting](/Images/PowerBI_Forecasting.png)
+
+**Sheet 4: Terms & Definitions**
+
+The fourth sheet doesn't contain any visuals, but provides more information about the dashboard.
+There is information about what each sheet does, a glossary for some definitions and terms, notes about its creation, and the contact information of the dashboard author.
+
+This page can be navigated to manually, or by clicking the blue information icon in the top right of all the other sheets.
+
+![PowerBI Terms & Definitions](/Images/PowerBI_Terms_and_Definitions.png)
